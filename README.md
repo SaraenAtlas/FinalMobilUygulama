@@ -2,17 +2,17 @@
 
 DOT311 Mobil Uygulama Geliştirme I dersi final projesi. Oyuncunun karakterleri inceleyip kendi takımını kurabildiği bir mobil uygulama.
 
-- **Ad Soyad: Öykü EFE
-- **Öğrenci No: .........261
+- **Ad Soyad:** Öykü EFE
+- **Öğrenci No:** .........261
 - **Figma:** [eklenecek]
 
 ## Kişisel Kural
 
 Öğrenci numaramın son hanesine göre:
 
-- **Son hane: 1
-- **Kapasite: 3
-- **Ağırlıklı stat: Power
+- **Son hane:** 1
+- **Kapasite:** 3
+- **Ağırlıklı stat:** Power
 
 Takım puanı = takımın dört stat toplamı + ağırlıklı statın toplamı
 
